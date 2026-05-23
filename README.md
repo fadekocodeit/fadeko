@@ -2,14 +2,16 @@
 
 ## About Me
 - 🌱 Learning Frontend Development
-- 💻 Working with HTML, CSS, TailwindCSS, and React
+- 💻 Working with HTML, CSS, TailwindCSS, Bootstrap and React
 - 🚀 Building projects daily
+- Open to learning daily
 
 ## Skills
 - HTML
 - CSS
 - Git & Github
 - TailwindCSS
+- Bootstrap
 - Responsiveness Design
   
 
